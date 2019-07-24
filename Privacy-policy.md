@@ -1,4 +1,5 @@
 
+`
 <!DOCTYPE html>
     <html>
     <head>
@@ -121,4 +122,4 @@
                     <a href="https://app-privacy-policy-generator.firebaseapp.com/" target="_blank">App Privacy Policy Generator</a></p>
     </body>
     </html>
-      
+      `
